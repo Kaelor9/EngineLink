@@ -92,10 +92,20 @@ version instead of one update each. Newest at the bottom of each section.
     heater. Reading the heater's own control unit over its diagnostic line
     is the third option: more data (state, faults, hours) but a proprietary
     protocol per make, so only if the pump count is not enough.
-  - To find out first (owner): the heater's make and model, whether it
-    draws from the main tank or its own, and the pump's volume per stroke
-    (data sheet, or one measured run into a measuring glass). Then: the
-    pump's drive voltage and wave shape, to check the input circuit fits.
+  - **The heater (owner's photos of the type plate, 2026-11-30):**
+    Eberspächer **Airtronic M D4**, part number 25 2113, diesel, 12 V,
+    40 W, 4 kW, first put into service in 2007. From Eberspächer's manual
+    for the Airtronic D2/D4 (not yet checked against the manual for
+    25 2113): fuel 0.11 / 0.25 / 0.38 / 0.51 L/h at 0.9 / 2 / 3 / 4 kW, so
+    up to about 5 L in a 10-hour night. Diagnostics: a K-line on the
+    blue/white wire of the heater's harness. That line answers a tester's
+    requests, so reading it means sending to the heater, against
+    EngineLink's listen-only rule, and the protocol is Eberspächer's own:
+    one more reason to start with the pump count.
+  - Still to find out (owner): whether the heater draws from the engines'
+    tank or its own, and the dosing pump's volume per stroke (data sheet,
+    or one measured run into a measuring glass). Then: the pump's drive
+    voltage and wave shape, to check the input circuit fits.
   - Nothing here is verified on the boat; the stroke volume and the input's
     suitability are assumptions until measured.
 
