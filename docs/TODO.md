@@ -76,6 +76,29 @@ version instead of one update each. Newest at the bottom of each section.
     log and heading match the ST60; the trip export has the navigation
     columns.
 
+- **Diesel heater on the boat: its fuel is not counted (owner, 2026-11-30;
+  idea, nothing built).** The heater burns diesel that EngineLink does not
+  see. If it draws from the same tank as the engines, the tank estimate and
+  the fill-up calibration drift by what it used. Two ways were raised:
+  - *A meter in the heater's fuel hose.* Not preferred: the flow is small
+    (roughly 0.1–0.6 L/h), which ordinary inline meters measure badly, and
+    it adds joints to a fuel line.
+  - *Reading the heater.* Preferred, in its simplest form: count the strokes
+    of the heater's **dosing pump**. These heaters meter their fuel with a
+    solenoid pump that delivers a fixed amount per stroke, so strokes ×
+    volume per stroke = litres, without touching the fuel line. The board
+    already has an isolated digital input (GPIO38, optocoupler) that could
+    take the pump's drive signal; only listening, nothing is sent to the
+    heater. Reading the heater's own control unit over its diagnostic line
+    is the third option: more data (state, faults, hours) but a proprietary
+    protocol per make, so only if the pump count is not enough.
+  - To find out first (owner): the heater's make and model, whether it
+    draws from the main tank or its own, and the pump's volume per stroke
+    (data sheet, or one measured run into a measuring glass). Then: the
+    pump's drive voltage and wave shape, to check the input circuit fits.
+  - Nothing here is verified on the boat; the stroke volume and the input's
+    suitability are assumptions until measured.
+
 ## Wi-Fi (plan revised 2026-11-09, section 10 added 2026-11-10: 0.17.0-rc5)
 
 The authoritative plan is [docs/WIFI_PLAN_2026-11-09.md](WIFI_PLAN_2026-11-09.md);
