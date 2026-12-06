@@ -110,9 +110,16 @@ version instead of one update each. Newest at the bottom of each section.
     thirstier than they are. Until the heater is counted, fill-ups from a
     period with much heater use should not be marked "full tank" for the
     calibration, or be read with that in mind.
-  - Still to find out (owner): the dosing pump's volume per stroke (a photo
-    of the pump's label, or one measured run into a measuring glass), then
-    the pump's drive voltage and wave shape, to check the input fits.
+  - **The pump:** Espar/Eberspächer's Airtronic D2/D4 repair manual gives
+    the 12 V metering pump as part number 22 4519 01 00 00 (coil about
+    9.5 Ω), mounted apart from the heater on the fuel line, inlet low,
+    15–35° rising. Not yet seen on the boat. The manual's fuel quantity test
+    runs the pump for 110 s on a D4 and expects 5.0–6.0 ml; the volume per
+    stroke is not given. Plan: run that test into a measuring glass with
+    EngineLink counting the pulses; ml ÷ pulses = volume per stroke.
+  - Still to find out (owner): where the pump sits (it ticks while the
+    heater runs), then its drive voltage and wave shape, to check the input
+    fits.
   - When built: the heater's litres come off the tank estimate and out of
     the calibration's equation, shown as their own line (not engine fuel).
   - Nothing here is verified on the boat; the stroke volume and the input's
