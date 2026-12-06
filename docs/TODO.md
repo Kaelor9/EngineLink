@@ -120,6 +120,16 @@ version instead of one update each. Newest at the bottom of each section.
   - Still to find out (owner): where the pump sits (it ticks while the
     heater runs), then its drive voltage and wave shape, to check the input
     fits.
+  - **Connection (from the KiCad files, 2026-12-06):** the isolated input is
+    the 2-pin header J4 ("B+"/"B−"): 3.3 kΩ (R13) in series with the
+    TLP2361's LED, a reverse diode across it (D9) and a TVS (D8, part value
+    not given in the schematic). At 12–14.4 V a tap draws about 3–4 mA,
+    nothing next to the pump's ~1.3 A (12 V / 9.5 Ω). J4 goes in parallel
+    with the pump's two wires, + to the wire that is positive during a
+    stroke; reversed, nothing counts and nothing is damaged. The on-board
+    LED "ISO INPUT" (INPUT1) lights while the input is driven, so each
+    stroke can be seen without firmware. Today the firmware only reports
+    the level (`/api/state` "opto"); counting strokes is not built.
   - When built: the heater's litres come off the tank estimate and out of
     the calibration's equation, shown as their own line (not engine fuel).
   - Nothing here is verified on the boat; the stroke volume and the input's
