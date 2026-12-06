@@ -102,10 +102,19 @@ version instead of one update each. Newest at the bottom of each section.
     requests, so reading it means sending to the heater, against
     EngineLink's listen-only rule, and the protocol is Eberspächer's own:
     one more reason to start with the pump count.
-  - Still to find out (owner): whether the heater draws from the engines'
-    tank or its own, and the dosing pump's volume per stroke (data sheet,
-    or one measured run into a measuring glass). Then: the pump's drive
-    voltage and wave shape, to check the input circuit fits.
+  - **It draws from the engines' tank (owner, 2026-12-06).** So today the
+    heater's diesel is missing in two places: the tank estimate shows more
+    than is aboard, and the fill-up calibration (`calRow()` in `fuel.ino`)
+    puts every pumped litre on the engines, so a heated winter between two
+    fill-ups raises the engines' correction factor and makes them look
+    thirstier than they are. Until the heater is counted, fill-ups from a
+    period with much heater use should not be marked "full tank" for the
+    calibration, or be read with that in mind.
+  - Still to find out (owner): the dosing pump's volume per stroke (a photo
+    of the pump's label, or one measured run into a measuring glass), then
+    the pump's drive voltage and wave shape, to check the input fits.
+  - When built: the heater's litres come off the tank estimate and out of
+    the calibration's equation, shown as their own line (not engine fuel).
   - Nothing here is verified on the boat; the stroke volume and the input's
     suitability are assumptions until measured.
 
